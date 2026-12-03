@@ -1,0 +1,90 @@
+{
+    "project": "CASIA2 Image Forgery Detection and Localization",
+    "notebook": "03_Data_Preprocessing",
+    "dataset": {
+        "total_classification_images": 12614,
+        "authentic_images": 7491,
+        "tampered_images": 5123
+    },
+    "group_aware_split": {
+        "test": {
+            "total": 1891,
+            "authentic": 1123,
+            "tampered": 768
+        },
+        "train": {
+            "total": 8830,
+            "authentic": 5244,
+            "tampered": 3586
+        },
+        "validation": {
+            "total": 1893,
+            "authentic": 1124,
+            "tampered": 769
+        }
+    },
+    "source_group_validation": {
+        "total_groups": 6522,
+        "cross_split_groups": 0,
+        "largest_component": "ani00001",
+        "largest_component_images": 3813,
+        "largest_component_split": "train"
+    },
+    "segmentation_dataset": {
+        "total_valid_pairs": 4964,
+        "pairs_by_split": {
+            "test": 749,
+            "train": 3472,
+            "validation": 743
+        },
+        "dimension_mismatches": 0,
+        "unreadable_pairs": 0,
+        "missing_image_files": 0,
+        "missing_mask_files": 0,
+        "groups_crossing_splits": 0
+    },
+    "excluded_or_unmatched_data": {
+        "unmatched_tampered_images": 142,
+        "unused_groundtruth_masks": 142,
+        "dimension_mismatched_pairs": 17
+    },
+    "preprocessing": {
+        "image_size": [
+            224,
+            224
+        ],
+        "image_channels": 3,
+        "image_format": "RGB",
+        "image_dtype": "float32",
+        "image_normalization": "Divide by 255",
+        "image_interpolation": "LANCZOS",
+        "mask_size": [
+            224,
+            224
+        ],
+        "mask_format": "Grayscale",
+        "mask_dtype": "float32",
+        "mask_interpolation": "NEAREST",
+        "mask_threshold": 128,
+        "mask_values": [
+            0,
+            1
+        ]
+    },
+    "preprocessing_validation": {
+        "tested_samples": 9,
+        "tested_splits": [
+            "test",
+            "train",
+            "validation"
+        ],
+        "all_checks_passed": true
+    },
+    "limitations": [
+        "Visual image-mask alignment review remains pending.",
+        "Source groups were derived from filename identifiers.",
+        "The largest connected component was assigned entirely to training.",
+        "CASIA2 results alone do not establish generalization to unseen external datasets.",
+        "Image format distribution differs strongly between Authentic and Tampered classes."
+    ]
+}

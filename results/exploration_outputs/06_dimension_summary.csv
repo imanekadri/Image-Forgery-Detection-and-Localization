@@ -1,0 +1,3 @@
+label,image_count,min_width,max_width,mean_width,min_height,max_height,mean_height,mean_resolution,mean_aspect_ratio
+Authentic,7491,160,900,381.79,160,901,316.14,123728.23,1.27
+Tampered,5123,160,900,450.29,160,901,343.99,166353.61,1.36

@@ -1,0 +1,44 @@
+{
+    "dataset_name": "CASIA2",
+    "random_state": 42,
+    "total_images": 12614,
+    "total_groups": 6522,
+    "largest_component": {
+        "group_id": "ani00001",
+        "images": 3813,
+        "assigned_split": "train"
+    },
+    "splits": {
+        "train": {
+            "total_images": 8830,
+            "authentic_images": 5244,
+            "tampered_images": 3586,
+            "percentage": 70.0
+        },
+        "validation": {
+            "total_images": 1893,
+            "authentic_images": 1124,
+            "tampered_images": 769,
+            "percentage": 15.01
+        },
+        "test": {
+            "total_images": 1891,
+            "authentic_images": 1123,
+            "tampered_images": 768,
+            "percentage": 14.99
+        }
+    },
+    "validation": {
+        "all_images_preserved": true,
+        "unique_filenames": true,
+        "no_missing_assignments": true,
+        "no_group_crossing": true,
+        "no_group_overlap": true,
+        "exact_class_targets": true
+    },
+    "manifests": {
+        "train": "/content/drive/MyDrive/Reconnaissance_des_Formes_et_Vision_Artificielle/projet_Image-Forgery-Detection/results/preprocessing_outputs/14_train_manifest.csv",
+        "validation": "/content/drive/MyDrive/Reconnaissance_des_Formes_et_Vision_Artificielle/projet_Image-Forgery-Detection/results/preprocessing_outputs/15_validation_manifest.csv",
+        "test": "/content/drive/MyDrive/Reconnaissance_des_Formes_et_Vision_Artificielle/projet_Image-Forgery-Detection/results/preprocessing_outputs/16_test_manifest.csv"
+    }
+}
