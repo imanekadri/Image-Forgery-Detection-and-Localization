@@ -1,4 +1,0 @@
-dataset_part,total_images,authentic_images,tampered_images,authentic_percentage,tampered_percentage
-Complete Dataset,12614,7491,5123,59.39,40.61
-Largest Component,3813,794,3019,20.82,79.18
-Remaining Components,8801,6697,2104,76.09,23.91

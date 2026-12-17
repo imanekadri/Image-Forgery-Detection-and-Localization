@@ -1,4 +1,0 @@
-dataset_group,total_files,image_files,non_image_files,extensions
-Au,7493,7491,2,"{'[no extension]': 1, '.jpg': 7437, '.bmp': 54, '.db': 1}"
-Tp,5126,5123,3,"{'[no extension]': 1, '.db': 1, '.tif': 3059, '.jpg': 2064, '.txt': 1}"
-Ground Truth,5124,5123,1,"{'[no extension]': 1, '.png': 5123}"

@@ -1,2 +1,11 @@
-# CASIA2 dataset — keep locally, never upload
-data/raw/CASIA2/
+# Ignore large datasets, processed image caches, and binary model weights
+data/raw/
+data/extracted/
+data/processed/
+*.pth
+*.joblib
+*.npz
+*.zip
+__pycache__/
+*.pyc
+.ipynb_checkpoints/

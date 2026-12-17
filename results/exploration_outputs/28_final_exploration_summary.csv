@@ -1,9 +1,0 @@
-category,metric,value
-Dataset,Total images,12614
-Dataset,Authentic images,7491
-Dataset,Tampered images,5123
-Ground Truth,Analyzed image-mask pairs,4964
-Ground Truth,Mean manipulated area (%),8.8872
-Visual Inspection,Selected pairs,12
-Visual Inspection,Displayed pairs,12
-Visual Inspection,Manual review,PENDING
